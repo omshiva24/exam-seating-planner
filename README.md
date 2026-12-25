@@ -50,6 +50,7 @@ All of this lives in one plain JavaScript file, `seating.js`, with no page code 
 | `src/data.js` | Colours, sample data and small helpers |
 
 **Run the HTML version:** open `index.html` in a browser. No install, no build step.
+**Run the tests:** `node tests/seating.test.js` (8,000 random exams: every student seated once, and strict mode never seats one branch together).
 **Run the React version:** `cd react`, then `npm install` and `npm run dev`.
 
 ## Licence

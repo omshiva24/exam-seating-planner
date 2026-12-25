@@ -89,8 +89,8 @@ function planSeating(branches, halls, strict) {
           if (strict) {
             grid[r].push({ gap: true });
             emptySeats++;
-            continue;
-          } // left empty on purpose
+            continue; // left empty on purpose
+          }
           for (let i = 0; i < queues.length; i++) {
             if (left(queues[i]) > 0 && (pick === -1 || left(queues[i]) > left(queues[pick])))
               pick = i;
